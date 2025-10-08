@@ -1,0 +1,98 @@
+/* ===== Basic Page Style ===== */
+/* Background uses the supplied image 'waste_management.jpg' located in the same folder as this CSS.
+   A semi-opaque dark overlay is applied so foreground text remains readable. */
+body {
+  /* prefer images stored in assets/ for organization; fallback to top-level filename if missing */
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('assets/waste_management.jpg'), url('waste_management.jpg');
+  background-size: cover;        /* makes image fill the page */
+  background-position: center;   /* centers the image */
+  background-repeat: no-repeat;  /* don’t repeat */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;                  /* text color on image */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+  background-color: #1f8a70;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  padding: 100px 20px;
+  background: linear-gradient(to right, #56ab2f, #a8e063);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* ===== Button Style ===== */
+.btn {
+  background-color: white;
+  color: #1f8a70;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #1f8a70;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background-color: #1f8a70;
+  color: white;
+  padding: 15px;
+  margin-top: 50px;
+}
+/* ===== Contact Form Styling ===== */
+form input, form textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+form input:focus, form textarea:focus {
+  outline: 2px solid #1f8a70;
+}
